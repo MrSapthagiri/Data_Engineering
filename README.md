@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/What-is-Data-engineering.webp" alt="Data Engineering — Build, move, transform, and serve data" width="900">
+  <img src="assets/what-is-data-engineering.jpg" alt="Data Engineering — Build, move, transform, and serve data" width="900">
 </div>
 
 <div align="center">
