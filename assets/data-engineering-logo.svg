@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Data Engineering</title>
+  <desc id="description">A connected data pipeline flows into a cloud, alongside the words Build, Move, Transform, Serve.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101a35"/>
+      <stop offset="1" stop-color="#172b52"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#48d6c6"/>
+      <stop offset="1" stop-color="#71a7ff"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#81f0dc"/>
+      <stop offset="1" stop-color="#64a5ff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="30" fill="url(#background)"/>
+  <circle cx="1020" cy="68" r="115" fill="#263e6c" opacity=".34"/>
+  <circle cx="184" cy="330" r="136" fill="#1e4568" opacity=".26"/>
+
+  <g fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 180h54m62 0h44m62 0h55m64 0h45" stroke-width="8" opacity=".9"/>
+    <path d="m335 168 15 12-15 12m64-12 15 12-15 12" stroke-width="6"/>
+    <path d="M86 147h57m-57 18h57m-57 18h57m-57 18h57" stroke-width="5" opacity=".72"/>
+    <rect x="150" y="136" width="64" height="88" rx="13" stroke-width="5"/>
+    <path d="M163 158h38m-38 20h38m-38 20h27" stroke-width="4" opacity=".8"/>
+    <rect x="261" y="151" width="63" height="58" rx="14" stroke-width="5"/>
+    <path d="M278 168h29m-29 17h29m-29 17h18" stroke-width="4" opacity=".8"/>
+    <rect x="367" y="136" width="64" height="88" rx="13" stroke-width="5"/>
+    <path d="M380 158h38m-38 20h38m-38 20h27" stroke-width="4" opacity=".8"/>
+  </g>
+
+  <g filter="url(#glow)">
+    <path d="M472 199h29c-3-7-5-14-5-22 0-28 22-50 50-50 22 0 41 14 48 34 6-4 14-7 22-7 23 0 41 18 41 41 0 1 0 3-.1 4h15c15 0 27 12 27 27s-12 27-27 27H472c-15 0-27-12-27-27s12-27 27-27Z" fill="url(#cloud)" opacity=".98"/>
+    <path d="m530 216 22-24 18 17 29-34" fill="none" stroke="#142649" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <circle cx="530" cy="216" r="5" fill="#142649"/>
+    <circle cx="552" cy="192" r="5" fill="#142649"/>
+    <circle cx="570" cy="209" r="5" fill="#142649"/>
+    <circle cx="599" cy="175" r="5" fill="#142649"/>
+  </g>
+
+  <path d="M742 63v234" stroke="#83a6d9" stroke-width="2" opacity=".35"/>
+  <text x="790" y="145" fill="#f3f7ff" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="1">DATA</text>
+  <text x="790" y="204" fill="#f3f7ff" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="1">ENGINEERING</text>
+  <text x="793" y="255" fill="#a9c5eb" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="3">BUILD  ·  MOVE  ·  TRANSFORM  ·  SERVE</text>
+  <rect x="793" y="278" width="105" height="5" rx="2.5" fill="url(#accent)"/>
+</svg>
