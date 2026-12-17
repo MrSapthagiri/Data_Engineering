@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
-  <title id="title">Data Engineering</title>
-  <desc id="description">A connected data pipeline flows into a cloud, alongside the words Build, Move, Transform, Serve.</desc>
+  <title id="title">Engineer the Flow — Data Engineering Roadmap</title>
+  <desc id="description">A connected data pipeline flows into a cloud, with the headline Engineer the Flow and the message From Raw Data to Real-World Impact.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#101a35"/>
@@ -48,8 +48,9 @@
   </g>
 
   <path d="M742 63v234" stroke="#83a6d9" stroke-width="2" opacity=".35"/>
-  <text x="790" y="145" fill="#f3f7ff" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="1">DATA</text>
-  <text x="790" y="204" fill="#f3f7ff" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="1">ENGINEERING</text>
-  <text x="793" y="255" fill="#a9c5eb" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="3">BUILD  ·  MOVE  ·  TRANSFORM  ·  SERVE</text>
-  <rect x="793" y="278" width="105" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="790" y="123" fill="#f3f7ff" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="1">ENGINEER</text>
+  <text x="790" y="174" fill="#f3f7ff" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="1">THE FLOW</text>
+  <text x="793" y="216" fill="#81f0dc" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">DATA ENGINEERING  ·  31-MODULE ROADMAP</text>
+  <text x="793" y="253" fill="#a9c5eb" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">FROM RAW DATA TO REAL-WORLD IMPACT</text>
+  <rect x="793" y="278" width="150" height="5" rx="2.5" fill="url(#accent)"/>
 </svg>

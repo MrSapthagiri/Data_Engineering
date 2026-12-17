@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="assets/what-is-data-engineering.jpg" alt="Data Engineering — Build, move, transform, and serve data" width="900">
+  <img src="assets/what-is-data-engineering.jpg" alt="Engineer the flow: data engineering from raw data to real-world impact" width="900">
 </div>
 
 <div align="center">
 
-### A practical roadmap from raw data to production-ready platforms
+### Engineer the flow. Build data systems that scale.
 
-Learn the foundations, build reliable data pipelines, scale with distributed systems, and bring it all together in cloud and industry-style projects.
+Master the journey from raw data to real-world impact through 31 modules in programming, pipelines, big data, cloud platforms, and production engineering.
 
 </div>
 
